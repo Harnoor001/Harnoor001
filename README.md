@@ -1,49 +1,28 @@
-<div align="center">
+# Harnoor Singh Khalsa
 
-<!-- Every panel is a self-contained animated SVG built by ./scripts.
-     hero / projects: generated locally when the content changes.
-     neofetch / contributions: regenerated daily by .github/workflows/refresh-profile.yml -->
+I'm a final-year Computer Engineering student at Thapar Institute, Patiala. I work on machine learning and the backend and data systems around it. Lately it has mostly been research: drones, medical devices and manipulated media.
 
-<img src="./assets/hero.svg" width="100%" alt="Harnoor Singh Khalsa: Applied ML, real-time systems and AI-assisted engineering. Computer Engineering at Thapar Institute of Engineering and Technology." />
+I'm looking for an internship from January 2027 and a full-time role later that year, anywhere in India or remote. You can see more on [my portfolio](https://harnoorsinghkhalsa.vercel.app), read [my resume](https://harnoorsinghkhalsa.vercel.app/resume.pdf), or reach me on [LinkedIn](https://www.linkedin.com/in/harnoor1699) and at sharnoor998@gmail.com.
 
-<br />
+## Research
 
-<img src="./assets/neofetch.svg" width="100%" alt="neofetch-style summary: 4th-year Computer Engineering student at Thapar (TIET), Patiala. Focus on real-time ML systems, model efficiency and spec-driven LLM pair-programming. Stack: PyTorch, scikit-learn, LightGBM, Pandas, NumPy, SQL, Plotly, FastAPI, Flask, Streamlit, Kafka, Redis. Live GitHub stats refreshed daily." />
+[UAV health management](https://harnoorsinghkhalsa.vercel.app/work/uav-ivhm): finding faults in a drone early and estimating how long each part will last. I'm one of the three students who started the project. DRDO has approved a grant for it, with some verification and documentation still to be done.
 
-<h3><code>Harnoor Singh Khalsa ~ $ ls ~/projects</code></h3>
+[DEV-SENSE](https://harnoorsinghkhalsa.vercel.app/work/devsense): intrusion detection for medical devices, trained with federated learning so that their traffic never leaves the device. I led the capstone team of five. It reaches 98.33% recall on the CICIoMT2024 dataset. The paper is submitted and the design patent is approved.
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/Harnoor001/Realtime-Delivery-ETA"><img src="./assets/projects/Realtime-Delivery-ETA.svg" width="100%" alt="Realtime-Delivery-ETA: streaming ETA prediction with Kafka, Redis, quantile LightGBM and FastAPI" /></a></td>
-<td width="50%"><a href="https://github.com/Harnoor001/Self-Pruning-Network"><img src="./assets/projects/Self-Pruning-Network.svg" width="100%" alt="Self-Pruning-Network: PyTorch CIFAR-10 network with learned structured pruning, 67% fewer parameters and 8x faster inference" /></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/Harnoor001/stock-market-trend-analysis"><img src="./assets/projects/stock-market-trend-analysis.svg" width="100%" alt="stock-market-trend-analysis: returns, risk and trend analysis of five tech stocks against SPY with a Streamlit dashboard" /></a></td>
-<td width="50%"><a href="https://github.com/Harnoor001/TOPSIS-Text-Summarization-Model-Selection-A5"><img src="./assets/projects/TOPSIS-Text-Summarization-Model-Selection-A5.svg" width="100%" alt="TOPSIS summarizer selection: ranking BART, T5, PEGASUS, DistilBART and LongT5 with multi-criteria decision making" /></a></td>
-</tr>
-</table>
+[Self-Pruning-Network](https://github.com/Harnoor001/Self-Pruning-Network): a network that learns which of its own connections to drop. Removing 60% of the neurons made it 8 times faster on CPU and cost less than one point of accuracy on average. A follow-up study found that the learned score picks neurons worse than chance does, and I'm writing that up as a paper.
 
-<h3><code>harnoor ~ $ git log --since="1 year ago"</code></h3>
+## Projects
 
-<img src="./assets/contributions.svg" width="100%" alt="Harnoor's GitHub contribution graph for the last 12 months, refreshed daily" />
+- [MediaForensics](https://harnoorsinghkhalsa.vercel.app/work/mediaforensics) detects AI-made and AI-edited photos, video and speech, and shows where the edit is.
+- [PadosiCharge](https://harnoorsinghkhalsa.vercel.app/work/padosicharge) lets you rent a neighbour's socket to charge an e-scooter. Payments still run in test mode, ahead of a pilot in one city.
+- [Lecture Feedback](https://harnoorsinghkhalsa.vercel.app/work/lecture-feedback) is a team project, live on iOS and Android for more than 10,000 students, who rate lectures while the course is still running.
+- [RAG-Document-QA](https://github.com/Harnoor001/RAG-Document-QA) answers questions about a PDF with page numbers, entirely on your own machine. It refuses when the document doesn't say.
+- [cart-abandonment-analysis](https://github.com/Harnoor001/cart-abandonment-analysis) works out where a food app loses people at checkout and what fixing it is worth, on synthetic data. There is a [live dashboard](https://hungrly-checkout-leaks.vercel.app).
+- [stock-market-trend-analysis](https://github.com/Harnoor001/stock-market-trend-analysis) covers five years of the Nifty 50. Two of the crashes in it turned out to be errors in the Yahoo Finance data. There is a [live dashboard](https://stock-market-trend-analysis-hsk.streamlit.app) for this one too.
 
-<h3><code>harnoor ~ $ cat contact.txt</code></h3>
+## Background
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Harnoor_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harnoor1699/)
-[![Email](https://img.shields.io/badge/Email-sharnoor998@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharnoor998@gmail.com)
+I spent the summer of 2026 as an ML intern at Duple IT Solutions, building number plate recognition. I also co-founded [Sachkhand Labs](https://sachkhandlabs.com), a studio for security, research and software. I led the team that won Makeathon 6.0, and was a national finalist in the Tata Imagination Challenge 2026.
 
-</div>
-
-<details>
-<summary><b>About me, in plain text</b></summary>
-<br />
-
-Fourth-year Computer Engineering student at Thapar Institute of Engineering and Technology, focused on machine learning and applied AI. Most of my work sits at the intersection of structured ML pipelines (feature engineering, ensembling, calibration) and AI-assisted software engineering, where I treat large language models as build partners under a disciplined, spec-driven process rather than ad hoc prompting.
-
-Currently building **[Realtime-Delivery-ETA](https://github.com/Harnoor001/Realtime-Delivery-ETA)** in public: a streaming ETA service for food and quick-commerce delivery.
-
-</details>
-
-<div align="center">
-<sub>Every panel above is a hand-rolled animated SVG generated by <a href="./scripts">./scripts</a>; the live ones refresh daily via GitHub Actions.</sub>
-</div>
+I work with Python, SQL and TypeScript, and with PyTorch, FastAPI, PostgreSQL and Docker.
