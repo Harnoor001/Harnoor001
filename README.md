@@ -1,28 +1,42 @@
-# Harnoor Singh Khalsa
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-still-night.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still-day.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-night.webp">
+  <img src="assets/hero-day.webp" width="100%" alt="Harnoor Singh Khalsa, final-year Computer Engineering student at Thapar Institute, working in AI, backend and data. Beside the portrait a small drone comes apart and rebuilds itself into four of the projects below.">
+</picture>
+</p>
 
-I'm a final-year Computer Engineering student at Thapar Institute, Patiala. I work on machine learning and the backend and data systems around it. Lately it has mostly been research: drones, medical devices and manipulated media.
+I build software that notices what people miss: a drone part about to fail, an attack on a medical device, a faked photo. I'm looking for an internship from January 2027 and a full-time role later that year, anywhere in India or remote.
 
-I'm looking for an internship from January 2027 and a full-time role later that year, anywhere in India or remote. You can see more on [my portfolio](https://harnoorsinghkhalsa.vercel.app), read [my resume](https://harnoorsinghkhalsa.vercel.app/resume.pdf), or reach me on [LinkedIn](https://www.linkedin.com/in/harnoor1699) and at sharnoor998@gmail.com.
+<p>
+  <a href="https://harnoorsinghkhalsa.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-night.webp"><img src="assets/button-portfolio-day.webp" width="138" alt="Portfolio"></picture></a>
+  <a href="https://harnoorsinghkhalsa.vercel.app/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-resume-night.webp"><img src="assets/button-resume-day.webp" width="124" alt="Resume"></picture></a>
+  <a href="https://www.linkedin.com/in/harnoor1699"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-night.webp"><img src="assets/button-linkedin-day.webp" width="133" alt="LinkedIn"></picture></a>
+  <a href="mailto:sharnoor998@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-night.webp"><img src="assets/button-email-day.webp" width="101" alt="Email"></picture></a>
+</p>
 
-## Research
+## Six projects
 
-[UAV health management](https://harnoorsinghkhalsa.vercel.app/work/uav-ivhm): finding faults in a drone early and estimating how long each part will last. I'm one of the three students who started the project. DRDO has approved a grant for it, with some verification and documentation still to be done.
+<p align="center">
+  <a href="https://harnoorsinghkhalsa.vercel.app/work/uav-ivhm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/uav-ivhm-night.webp"><img src="assets/uav-ivhm-day.webp" width="416" alt="UAV Health Management: finding faults in a drone before they bring it down. DRDO grant approved, verification pending."></picture></a>
+  <a href="https://harnoorsinghkhalsa.vercel.app/work/devsense"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/devsense-night.webp"><img src="assets/devsense-day.webp" width="416" alt="DEV-SENSE: medical devices learn to spot attacks together, without sharing their traffic. 98.33% recall on medical-device traffic."></picture></a>
+  <a href="https://harnoorsinghkhalsa.vercel.app/work/mediaforensics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mediaforensics-night.webp"><img src="assets/mediaforensics-day.webp" width="416" alt="MediaForensics: tells AI-made and AI-edited media from real, and shows where the edit is. 0.987 ROC-AUC on 909 images."></picture></a>
+  <a href="https://github.com/Harnoor001/Self-Pruning-Network"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/self-pruning-night.webp"><img src="assets/self-pruning-day.webp" width="416" alt="Self-Pruning Network: finds out which of its own connections matter, and drops the rest. 8 times faster for under 1 point of accuracy."></picture></a>
+  <a href="https://harnoorsinghkhalsa.vercel.app/work/lecture-feedback"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/lecture-feedback-night.webp"><img src="assets/lecture-feedback-day.webp" width="416" alt="Lecture Feedback: students rate a lecture while there is still time to change the course. More than 10,000 students, built by a team."></picture></a>
+  <a href="https://harnoorsinghkhalsa.vercel.app/work/padosicharge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/padosicharge-night.webp"><img src="assets/padosicharge-day.webp" width="416" alt="PadosiCharge: rent a neighbour's socket to charge your electric scooter. 276 database tests before the pilot."></picture></a>
+</p>
 
-[DEV-SENSE](https://harnoorsinghkhalsa.vercel.app/work/devsense): intrusion detection for medical devices, trained with federated learning so that their traffic never leaves the device. I led the capstone team of five. It reaches 98.33% recall on the CICIoMT2024 dataset. The paper is submitted and the design patent is approved.
+## More things I built
 
-[Self-Pruning-Network](https://github.com/Harnoor001/Self-Pruning-Network): a network that learns which of its own connections to drop. Removing 60% of the neurons made it 8 times faster on CPU and cost less than one point of accuracy on average. A follow-up study found that the learned score picks neurons worse than chance does, and I'm writing that up as a paper.
+<p align="center">
+  <a href="https://github.com/Harnoor001/RAG-Document-QA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rag-document-qa-night.webp"><img src="assets/rag-document-qa-day.webp" width="274" alt="RAG Document Q&amp;A: ask a PDF, get the page number."></picture></a>
+  <a href="https://github.com/Harnoor001/cart-abandonment-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cart-abandonment-night.webp"><img src="assets/cart-abandonment-day.webp" width="274" alt="Cart Abandonment: where a checkout loses people."></picture></a>
+  <a href="https://github.com/Harnoor001/stock-market-trend-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nifty-50-night.webp"><img src="assets/nifty-50-day.webp" width="274" alt="Nifty 50 Analysis: two crashes that never happened."></picture></a>
+</p>
 
-## Projects
+## How I got here
 
-- [MediaForensics](https://harnoorsinghkhalsa.vercel.app/work/mediaforensics) detects AI-made and AI-edited photos, video and speech, and shows where the edit is.
-- [PadosiCharge](https://harnoorsinghkhalsa.vercel.app/work/padosicharge) lets you rent a neighbour's socket to charge an e-scooter. Payments still run in test mode, ahead of a pilot in one city.
-- [Lecture Feedback](https://harnoorsinghkhalsa.vercel.app/work/lecture-feedback) is a team project, live on iOS and Android for more than 10,000 students, who rate lectures while the course is still running.
-- [RAG-Document-QA](https://github.com/Harnoor001/RAG-Document-QA) answers questions about a PDF with page numbers, entirely on your own machine. It refuses when the document doesn't say.
-- [cart-abandonment-analysis](https://github.com/Harnoor001/cart-abandonment-analysis) works out where a food app loses people at checkout and what fixing it is worth, on synthetic data. There is a [live dashboard](https://hungrly-checkout-leaks.vercel.app).
-- [stock-market-trend-analysis](https://github.com/Harnoor001/stock-market-trend-analysis) covers five years of the Nifty 50. Two of the crashes in it turned out to be errors in the Yahoo Finance data. There is a [live dashboard](https://stock-market-trend-analysis-hsk.streamlit.app) for this one too.
-
-## Background
-
-I spent the summer of 2026 as an ML intern at Duple IT Solutions, building number plate recognition. I also co-founded [Sachkhand Labs](https://sachkhandlabs.com), a studio for security, research and software. I led the team that won Makeathon 6.0, and was a national finalist in the Tata Imagination Challenge 2026.
+I'm one of three students behind the drone research, and I led the DEV-SENSE capstone team of five. Its paper is submitted and its design patent approved. In the summer of 2026 I interned in machine learning at Duple IT Solutions, on number plate recognition. I also co-founded [Sachkhand Labs](https://sachkhandlabs.com), led the team that won Makeathon 6.0, and was a national finalist in the Tata Imagination Challenge 2026.
 
 I work with Python, SQL and TypeScript, and with PyTorch, FastAPI, PostgreSQL and Docker.
